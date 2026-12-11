@@ -21,7 +21,9 @@ A short-term corporate treasury and liquidity projection model in Python for for
 
 ### 1. Direct & Indirect Cash Flow Roll-Forward
 
-$$\begin{aligned} \text{Ending Cash}_t &= \text{Beginning Cash}_t + \text{Operating Receipts}_t \\ &\quad - \text{Cash Disbursements}_t \pm \text{Financing Flows}_t \end{aligned}$$
+$$\text{Ending Cash}_t = \text{Beginning Cash}_t + \text{Operating Receipts}_t$$
+
+$$- \text{Cash Disbursements}_t \pm \text{Financing Flows}_t$$
 
 ### 2. Working Capital Burn Rate & Runway
 
